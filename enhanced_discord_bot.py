@@ -1046,7 +1046,7 @@ class TimerControls(discord.ui.View):
         embed.add_field(
             name=f"🇺🇸 {team_a_name} - Final DMT",
             value=f"**{allied_scores['total_dmt']:,.1f} DMT**\nCombat: {allied_scores['combat_total']:,.0f}\nCap: {allied_scores['cap_score']:,.1f} ({clock.format_time(clock.time_a)})",
-            inline=True
+            inline=False
         )
         embed.add_field(
             name=f"🇩🇪 {team_b_name} - Final DMT",
