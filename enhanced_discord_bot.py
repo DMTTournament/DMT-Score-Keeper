@@ -773,7 +773,7 @@ def build_embed(clock: ClockState):
     axis_name = clock.team_names.get('axis', 'Axis')
 
     embed.add_field(name=f"🇺🇸 {allied_name}", value=allies_value, inline=False)
-    embed.add_field(name=f"🇩🇪 {axis_name}", value=axis_value, inline=False)
+    embed.add_field(name=f"🇩🇪 {axis_name}", value=axis_value, inline=True)
 
     # Calculate and show DMT scores
     allied_scores = clock.calculate_dmt_score('allied')
@@ -794,7 +794,7 @@ def build_embed(clock: ClockState):
     if axis_scores['held_mid_bonus']:
         dmt_axis += f" | Held Mid: +285"
 
-    embed.add_field(name=f"🇺🇸 {allied_name}", value=dmt_allied, inline=True)
+    embed.add_field(name=f"🇺🇸 {allied_name}", value=dmt_allied, inline=False)
     embed.add_field(name=f"🇩🇪 {axis_name}", value=dmt_axis, inline=True)
 
     # Show leader
